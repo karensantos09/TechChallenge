@@ -12,61 +12,61 @@ build_property.EntryPointFilePath =
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = TechChallenge
 build_property.RootNamespace = TechChallenge
-build_property.ProjectDir = D:\2026 - 2 Sem\I4DS\TechChallenge\
+build_property.ProjectDir = /Users/DS2/Projeto2/TechChallenge/
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.RazorLangVersion = 10.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = D:\2026 - 2 Sem\I4DS\TechChallenge
+build_property.MSBuildProjectDirectory = /Users/DS2/Projeto2/TechChallenge
 build_property._RazorSourceGeneratorDebug = 
 build_property.EffectiveAnalysisLevelStyle = 10.0
 build_property.EnableCodeStyleSeverity = 
 
-[D:/2026 - 2 Sem/I4DS/TechChallenge/Views/Home/About.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxBYm91dC5jc2h0bWw=
+[/Users/DS2/Projeto2/TechChallenge/Views/Home/About.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9BYm91dC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/2026 - 2 Sem/I4DS/TechChallenge/Views/Home/Index.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+[/Users/DS2/Projeto2/TechChallenge/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9JbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/2026 - 2 Sem/I4DS/TechChallenge/Views/Home/Privacy.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+[/Users/DS2/Projeto2/TechChallenge/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9Qcml2YWN5LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/2026 - 2 Sem/I4DS/TechChallenge/Views/Shared/Error.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+[/Users/DS2/Projeto2/TechChallenge/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0Vycm9yLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/2026 - 2 Sem/I4DS/TechChallenge/Views/Shared/_ValidationScriptsPartial.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+[/Users/DS2/Projeto2/TechChallenge/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/2026 - 2 Sem/I4DS/TechChallenge/Views/Tech/About.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGVjaFxBYm91dC5jc2h0bWw=
+[/Users/DS2/Projeto2/TechChallenge/Views/Tech/About.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVGVjaC9BYm91dC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/2026 - 2 Sem/I4DS/TechChallenge/Views/Tech/Contact.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGVjaFxDb250YWN0LmNzaHRtbA==
+[/Users/DS2/Projeto2/TechChallenge/Views/Tech/Contact.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVGVjaC9Db250YWN0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/2026 - 2 Sem/I4DS/TechChallenge/Views/Tech/Dashboard.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGVjaFxEYXNoYm9hcmQuY3NodG1s
+[/Users/DS2/Projeto2/TechChallenge/Views/Tech/Dashboard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVGVjaC9EYXNoYm9hcmQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/2026 - 2 Sem/I4DS/TechChallenge/Views/Tech/Index.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGVjaFxJbmRleC5jc2h0bWw=
+[/Users/DS2/Projeto2/TechChallenge/Views/Tech/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVGVjaC9JbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/2026 - 2 Sem/I4DS/TechChallenge/Views/_ViewImports.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+[/Users/DS2/Projeto2/TechChallenge/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/2026 - 2 Sem/I4DS/TechChallenge/Views/_ViewStart.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+[/Users/DS2/Projeto2/TechChallenge/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/2026 - 2 Sem/I4DS/TechChallenge/Views/Shared/_Layout.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
-build_metadata.AdditionalFiles.CssScope = b-x51if88ydr
+[/Users/DS2/Projeto2/TechChallenge/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-jkgget62iq
