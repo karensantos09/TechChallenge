@@ -3091,19 +3091,19 @@
     ]
   },
   "packageFolders": {
-    "/Users/DS2/.nuget/packages/": {}
+    "/Users/ds2/.nuget/packages/": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/DS2/Projeto2/TechChallenge/TechChallenge.csproj",
+      "projectUniqueName": "/Users/ds2/Documents/i4DS/TechChallenge/TechChallenge.csproj",
       "projectName": "TechChallenge",
-      "projectPath": "/Users/DS2/Projeto2/TechChallenge/TechChallenge.csproj",
-      "packagesPath": "/Users/DS2/.nuget/packages/",
-      "outputPath": "/Users/DS2/Projeto2/TechChallenge/obj/",
+      "projectPath": "/Users/ds2/Documents/i4DS/TechChallenge/TechChallenge.csproj",
+      "packagesPath": "/Users/ds2/.nuget/packages/",
+      "outputPath": "/Users/ds2/Documents/i4DS/TechChallenge/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "/Users/DS2/.nuget/NuGet/NuGet.Config"
+        "/Users/ds2/.nuget/NuGet/NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net10.0"
