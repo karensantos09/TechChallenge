@@ -13,4 +13,6 @@ public class AppDbContext : DbContext // Herança do Contexto do EF Core
     // DbSet -> Representação da Tabela no Sistema
     // Para cada model do sistema, que for virar uma tabela no Banco de Dados, deverá ser adicionado um DbSet
     public DbSet<Aluno> Alunos {get; set;}
+    public DbSet<Categoria> Categorias {get; set;}
+
 }
