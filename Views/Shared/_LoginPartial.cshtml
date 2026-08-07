@@ -1,17 +1,29 @@
-		@using Microsoft.AspNetCore.Identity
+@using Microsoft.AspNetCore.Identity
 @inject SignInManager<IdentityUser> SignInManager
 
 @if (SignInManager.IsSignedIn(User))
 {
-    <span>Ola, @User.Identity?.Name!</span>
-    <form asp-action="Logout" method="post">
-        <button type="submit">Sair</button>
+    <span class="navbar-text me-3">
+        Olá, @User.Identity?.Name!
+    </span>
+
+    <form asp-action="Logout" method="post" class="d-inline">
+        <button type="submit" class="btn btn-sair">
+            Sair
+        </button>
     </form>
 }
 else
 {
-    <a asp-controller="Account" asp-action="Register">Cadastro</a>
-    <a asp-controller="Account" asp-action="Login">Entrar</a>
-}
+    <a asp-controller="Account"
+       asp-action="Register"
+       class="btn btn-cadastro me-2">
+        Cadastro
+    </a>
 
- 
+    <a asp-controller="Account"
+       asp-action="Login"
+       class="btn btn-entrar">
+        Entrar
+    </a>
+}

@@ -10,16 +10,12 @@ public class AccountController : Controller
     private readonly SignInManager<IdentityUser> _signInManager;
     private readonly RoleManager<IdentityRole> _roleManager;
 
-    public AccountController(
-        UserManager<IdentityUser> userManager,
-        SignInManager<IdentityUser> signInManager,
-        RoleManager<IdentityRole> roleManager)
+    public AccountController(UserManager<IdentityUser> userManager,SignInManager<IdentityUser> signInManager,RoleManager<IdentityRole> roleManager)
     {
         _userManager = userManager;
         _signInManager = signInManager;
         _roleManager = roleManager;
     }
-
     // =====================================
     // GET: /Account/Register
     // Exibe formulário de cadastro
@@ -29,31 +25,22 @@ public class AccountController : Controller
     {
         return View();
     }
-
     // =====================================
     // POST: /Account/Register
-    // Processa cadastro do usuário
+    // Cria novo usuário
     // =====================================
     [HttpPost]
     [ValidateAntiForgeryToken]
-    public async Task<IActionResult> Register(RegisterViewModel model)
-    {
+    public async Task<IActionResult> Register(RegisterViewModel model){
         if (!ModelState.IsValid)
         {
             return View(model);
         }
-
-        if (string.IsNullOrWhiteSpace(model.Role) ||
-            (model.Role != "Aluno" && model.Role != "Professor"))
-        {
-            ModelState.AddModelError("Role", "Selecione o tipo de usuário.");
-            return View(model);
-        }
-
+        // Verifica se email já existe
         var existingUser = await _userManager.FindByEmailAsync(model.Email);
         if (existingUser != null)
         {
-            ModelState.AddModelError("Email", "Este email já está em uso.");
+            ModelState.AddModelError("","Este email já está cadastrado.");
             return View(model);
         }
 
@@ -64,99 +51,84 @@ public class AccountController : Controller
             EmailConfirmed = true
         };
 
-        var createResult = await _userManager.CreateAsync(user, model.Senha);
-        if (!createResult.Succeeded)
+        var result = await _userManager.CreateAsync(user, model.Senha);
+
+        if (result.Succeeded)
         {
-            foreach (var error in createResult.Errors)
+            // Garante que a Role existe
+            if (!await _roleManager.RoleExistsAsync(model.Role))
             {
-                ModelState.AddModelError(string.Empty, error.Description);
+                await _roleManager.CreateAsync(new IdentityRole(model.Role));
             }
-            return View(model);
+            // Adiciona Role ao usuário
+            await _userManager.AddToRoleAsync(user,model.Role);
+            // Login automático após cadastro
+            await _signInManager.SignInAsync(user,isPersistent: false);
+
+            return RedirectToAction("Index","Home");
         }
 
-        if (!await _roleManager.RoleExistsAsync(model.Role))
+        foreach(var error in result.Errors)
         {
-            await _roleManager.CreateAsync(new IdentityRole(model.Role));
+            ModelState.AddModelError(
+                "",
+                error.Description
+            );
         }
 
-        var roleResult = await _userManager.AddToRoleAsync(user, model.Role);
-        if (!roleResult.Succeeded)
-        {
-            foreach (var error in roleResult.Errors)
-            {
-                ModelState.AddModelError(string.Empty, error.Description);
-            }
-            return View(model);
-        }
-
-        await _signInManager.SignInAsync(user, isPersistent: false);
-
-        return RedirectToAction("Index", "Home");
+        return View(model);
     }
-
     // =====================================
     // GET: /Account/Login
-    // Exibe formulário de login
+    // Exibe formulário login
     // =====================================
     [HttpGet]
-    public IActionResult Login(string? returnUrl = null)
+    public IActionResult Login(
+        string? returnUrl = null)
     {
-        return View(new LoginViewModel { ReturnUrl = returnUrl });
+        var model = new LoginViewModel
+        {
+            ReturnUrl = returnUrl
+        };
+        return View(model);
     }
-
     // =====================================
     // POST: /Account/Login
-    // Realiza autenticação
+    // Autentica usuário
     // =====================================
     [HttpPost]
     [ValidateAntiForgeryToken]
-    public async Task<IActionResult> Login(LoginViewModel model)
+    public async Task<IActionResult> Login(
+        LoginViewModel model)
     {
+
         if (!ModelState.IsValid)
         {
             return View(model);
         }
 
-        var result = await _signInManager.PasswordSignInAsync(
-            model.Email,
-            model.Senha,
-            model.Lembrar,
-            lockoutOnFailure: false);
-
-        if (!result.Succeeded)
+        var result = await _signInManager
+            .PasswordSignInAsync(model.Email,model.Senha,model.Lembrar,
+                lockoutOnFailure: false);
+            
+        if (result.Succeeded)
         {
-            ModelState.AddModelError(string.Empty, "Email ou senha inválidos.");
-            return View(model);
+            if (!string.IsNullOrEmpty(model.ReturnUrl))
+            {
+                return Redirect(model.ReturnUrl);
+            }
+            return RedirectToAction("Index","Home");
         }
 
-        if (!string.IsNullOrWhiteSpace(model.ReturnUrl) &&
-            Url.IsLocalUrl(model.ReturnUrl))
-        {
-            return Redirect(model.ReturnUrl);
-        }
 
-        return RedirectToAction("Index", "Home");
-    }
 
-    // =====================================
-    // POST: /Account/Logout
-    // Encerra sessão do usuário
-    // =====================================
-    [HttpPost]
-    [ValidateAntiForgeryToken]
-    public async Task<IActionResult> Logout()
-    {
-        await _signInManager.SignOutAsync();
-        return RedirectToAction("Index", "Home");
-    }
+        ModelState.AddModelError(
+            "",
+            "Email ou senha inválidos."
+        );
 
-    // =====================================
-    // GET: /Account/AccessDenied
-    // Página sem permissão
-    // =====================================
-    [HttpGet]
-    public IActionResult AccessDenied()
-    {
-        return View();
+
+
+        return View(model);
     }
 }

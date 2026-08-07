@@ -1,31 +1,91 @@
 html {
-  font-size: 14px;
+    font-size: 14px;
 }
 
 @media (min-width: 768px) {
-  html {
-    font-size: 16px;
-  }
+    html {
+        font-size: 16px;
+    }
 }
 
-.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
-  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+.btn:focus,
+.btn:active:focus,
+.btn-link.nav-link:focus,
+.form-control:focus,
+.form-check-input:focus {
+    box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
 }
 
 html {
-  position: relative;
-  min-height: 100%;
+    position: relative;
+    min-height: 100%;
 }
 
 body {
-  margin-bottom: 60px;
+    margin-bottom: 60px;
+    background-color: #F4CEFF;
+    font-family: serif;
 }
 
-.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
-  color: var(--bs-secondary-color);
-  text-align: end;
+.form-floating > .form-control-plaintext::placeholder,
+.form-floating > .form-control::placeholder {
+    color: var(--bs-secondary-color);
+    text-align: end;
 }
 
-.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
-  text-align: start;
+.form-floating > .form-control-plaintext:focus::placeholder,
+.form-floating > .form-control:focus::placeholder {
+    text-align: start;
+}
+
+/* Fonte serif em todo o site */
+body,
+button,
+input,
+select,
+textarea,
+table,
+th,
+td,
+a,
+p,
+span,
+label,
+li,
+.navbar,
+.nav-link,
+.btn,
+.card,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: serif;
+}
+/* Cor personalizada do projeto */
+.bg-lilas {
+    background-color: #B5B9F0 !important;
+    color: white !important;
+}
+
+.btn-lilas {
+    background-color: #B5B9F0;
+    border-color: #B5B9F0;
+    color: white;
+}
+
+.btn-lilas:hover {
+    background-color: #A4A9EC;
+    border-color: #A4A9EC;
+    color: white;
+}
+
+.btn-lilas:focus,
+.btn-lilas:active {
+    background-color: #A4A9EC;
+    border-color: #A4A9EC;
+    color: white;
+    box-shadow: 0 0 0 0.25rem rgba(181, 185, 240, 0.5);
 }
