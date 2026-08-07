@@ -13,7 +13,7 @@ html {
 .btn-link.nav-link:focus,
 .form-control:focus,
 .form-check-input:focus {
-    box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+    box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #B5B9F0;
 }
 
 html {
@@ -27,6 +27,7 @@ body {
     font-family: serif;
 }
 
+/* Placeholder */
 .form-floating > .form-control-plaintext::placeholder,
 .form-floating > .form-control::placeholder {
     color: var(--bs-secondary-color);
@@ -38,7 +39,7 @@ body {
     text-align: start;
 }
 
-/* Fonte serif em todo o site */
+/* Fonte do site */
 body,
 button,
 input,
@@ -64,28 +65,41 @@ h5,
 h6 {
     font-family: serif;
 }
-/* Cor personalizada do projeto */
-.bg-lilas {
+
+/* ========================= */
+/* CORES PERSONALIZADAS */
+/* ========================= */
+
+.bg-primary {
     background-color: #B5B9F0 !important;
+}
+
+.btn-primary {
+    background-color: #B5B9F0 !important;
+    border-color: #B5B9F0 !important;
     color: white !important;
 }
 
-.btn-lilas {
-    background-color: #B5B9F0;
-    border-color: #B5B9F0;
-    color: white;
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+    background-color: #A4A9EC !important;
+    border-color: #A4A9EC !important;
+    color: white !important;
 }
 
-.btn-lilas:hover {
-    background-color: #A4A9EC;
-    border-color: #A4A9EC;
-    color: white;
+.text-primary {
+    color: #B5B9F0 !important;
 }
 
-.btn-lilas:focus,
-.btn-lilas:active {
-    background-color: #A4A9EC;
-    border-color: #A4A9EC;
-    color: white;
-    box-shadow: 0 0 0 0.25rem rgba(181, 185, 240, 0.5);
+.border-primary {
+    border-color: #B5B9F0 !important;
+}
+
+a {
+    color: #8C93E6;
+}
+
+a:hover {
+    color: #6E77D8;
 }
